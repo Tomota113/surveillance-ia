@@ -1,0 +1,13 @@
+[project]
+name = "surveillance-ia"
+version = "0.1.0"
+description = "Extraction et modélisation des données de surveillance épidémiologique (DHIS2)"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
